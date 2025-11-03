@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- full form of HTML=HYPER TEXT MARKUP LANGUAGE  -->
+     <!-- hyper text matlab jo link karte hai ek page se dusre page  ko and markup languagge vo language hai jo ksis bhi chij(like structure and content )  ko difine karne ke liye tags  use karte hai   -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            text-align:centre;
+            border:1px solid #000;
+            border-collapse: collapse;
+            border-color: blue;
+        }
+        tr,td,th{
+           border:2px solid #834
+        }
+        video{
+            border-weight:20px;
+        }
+        #shubham{
+            text-align: center;
+            justify-content: center;
+        }
+
+    </style>
+</head>
+<body>
+    <p> Siddhikant is very amazing so funny 😂😂😂😂😂(❁´◡    <b style="color: aqua;">person</b>. He is very good person </p>
+   <h1>link </h1>
+    <a href="https://www.google.com/search?q=chrome&rlz=1C1CHBF_enIN1132IN1132&sourceid=chrome&ie=UTF-8" target="_blank"> google</a>
+    <!-- href="hypertext refrence" -->
+   <hr/> 
+   <h1>clickable images</h1>
+   <!-- first method for clickable img -->
+   <a href="https://in.search.yahoo.com/search?fr=mcafee&type=E210IN1510G0&p=mercedes-benz"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuS3RwWGj4l-W20k1feMhyoJegxrfca7o5VA&s" alt="car">
+</a> 
+<!--  second method for clickable img -->
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuS3RwWGj4l-W20k1feMhyoJegxrfca7o5VA&s"
+     alt="car"
+     usemap="#map"
+     width="250"
+     height="200"
+     />
+<!-- in the area we take any  shape like circle,rect,diamond, -->
+<map name="map">
+    <area
+     
+     shape="rect"
+    coords="0,0,20,20"
+    href="https://in.search.yahoo.com/search?fr=mcafee&type=E210IN1510G0&p=mercedes-benz"
+    alt="middle area"
+    />
+</map>
+<hr/>
+<h1>listing order and unorder </h1>
+    <ul style="list-style-type: disc;">
+        <li>bullet</li>
+        <li>scorpio</li>
+        <li>fortuner</li>
+    </ul>
+ <ol style="list-style-type: lower-roman;">
+        <li>bugatti</li>
+        <li>vision6</li>
+        <li>rolls royce</li>
+        
+    </ol>
+    <ol type="1" start="6">
+        <li>bugatti</li>
+        <li>vision6</li>
+        <li>rolls royce</li>
+        </ol>
+        <!-- nested list -->
+<ul>
+    <li>fruit
+        <ol>
+    
+        <li>banana</li>
+        <li>apple
+            <ul style="list-style-type: square;">
+            <li>green</li>
+            <li>redd</li>
+        </ul>
+    </li>
+        <li>pears</li>
+    </ol>
+    </li>
+    <li>vegetable</li>
+    <li>meat</li>
+</ul>
+<hr/>
+<ul style="list-style: none; display:flex;gap:15px">
+    <li><a href="https://www.mercedes-benz.co.in/passengercars.html?group=all&subgroup=see-all&view=BODYTYPE&gagcmid=GA_20685282646_153411963263_705630403106&gad_source=1&gclid=Cj0KCQjw4Oe4BhCcARIsADQ0cskpjEiyJRv_fHEh4BsXdlY_KqQDqig2MpZ2X3iayOUcpEcklM6yfAIaAlVSEALw_wcB&gclsrc=aw.ds" target="_blank">home</a></li>
+   <!-- aise hi in `
+    teeno ko -->
+    <li>about</li>
+    <li>service</li>
+    <li>reviwe</li>
+</ul>
+<hr/>
+<h2>html table</h2>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Class</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Shubham </td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td>Siddhi</td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>Sharma</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Sachin</td>
+            <td>6</td>
+        </tr>
+        <tr >
+            <td colspan="2">group of my freind</td>
+        </tr>
+    </tbody>
+</table>
+<!-- tagdi vali table -->
+ <h1>college time table </h1>
+ <hr/>
+ <table>
+    <thead>
+       <th colspan="7">time table</th>
+</thead>
+<tbody>
+    <tr>
+        <td rowspan="7">hours</td>
+        <td>mon</td>
+        <td>tue</td>
+        <td>wed</td>
+        <td>thu</td>
+        <td>fri</td>
+        <td>sat</td>
+    </tr>
+    <tr>    
+           <td>math</td>
+            <td>math</td>
+            <td>math</td>
+            <td>math</td>
+            <td>math</td>
+            <td>math</td>
+        
+    </tr>
+    <tr>
+        <td>math</td>
+        <td>math</td>
+        <td>math</td>
+        <td>math</td>
+        <td>math</td>
+        <td>math</td>
+    
+    </tr>
+    <tr>
+        
+        <td id="shubham" colspan="6">Lunch</td>
+    </tr>
+   <tr>
+            <td>math</td>
+            <td>math</td>
+            <td>math</td>
+            <td>math</td>
+            <td>math</td>
+            <td rowspan="2">games</td>
+  </tr>
+    <tr>
+        <td>math</td>
+        <td>math</td>
+        <td>math</td>
+        <td>math</td>
+        <td>math</td>
+        
+        </tr>    
+   </tbody>
+ </table>
+ <!-- iframe fir se dekh lena  -->
+  <hr/>
+<h1> html audio tag</h1>
+<audio controls autoplay>
+    <source src="https://cdn.pixabay.com/download/audio/2021/11/01/audio_00fa5593f3.mp3?filename=town-10169.mp3"
+        type="audio/mpeg" />
+    your browser does not support the audio element.
+</audio>
+<hr />
+<h1>html video tag</h1>
+<video width="320" height="240" controls>
+    <source src="movie.mp4" type="video/mp4">
+    your browser does not support the video element
+</video>
+<audio controls autoplay>
+    <source src="town-10169.mp3"
+        type="audio/mpeg" />
+    your browser does not support the audio element.
+</audio>
+<hr/>
+<h1>html form tag</h1
+    <form>
+        <div>
+            <label for="username">username</label>
+            <input type="text" placeholder="enter your name" id="username:"/>
+        </div>
+<div>
+    <lable for="email">email</lable>
+    <input type="email" id="inter the email"/>
+</div>
+<div>
+    <lable for="textarea">message</lable>
+    <textarea name="" id="textarea" cols="40" rows="20"></textarea>
+</div>
+<div>
+    <input type="submit" value="submit"/>
+</div>
+<button type="submit">submit</button>
+<div>
+    <lable for="password">password</lable>
+    <input type="password" id="password"/>
+</div>
+<div>
+    <lable for="number">max player</lable>
+    <input type="number" id="number" max="5" min="1"/>
+</div>
+<div>
+    <lable for="gender">gender</lable>
+    <input type="radio" name="gender" value="female"/>female
+    <input type="radio" name="gender" value="male"/>male
+</div>
+<div>
+    <lable for="hobbies">fav hobbies</lable>
+    <input type="checkbox" name="intrest" value="music"/>music
+    <input type="checkbox" name="intrest" value="sport"/>sport
+</div>
+</hr>
+<div>
+    <lable for="country" >fav country:</lable>
+    <select name="country" id="country">
+        <option value="usa">usa</option>
+        <option value="china">china</option>
+        <option value="england">england</option>
+        <option value="india">india</option>
+
+    </div>
+
+    <div>
+            <lable for="country"> select a countyr:</lable>
+            <input  type="text"name="couuntry" id="country" list="countries"/>
+        <datalist id="countries">
+                <option value="usa">usa</option>
+                <option value="china">china</option>
+                <option value="england">england</option>
+                <option value="india">india</option>
+        </datalist>
+    </div>
+    <div>
+        <lable for="file">select a file</lable>
+        <input type="file" name="fileupload"/>
+    </div>
+</form>
+</hr>
+<form>
+    <lable for="email">enter your email:</lable>
+    <input
+    type="email"
+    placeholder="enter  youur email"
+    name="email"
+    required
+    autocomplete="off"
+    size="35"
+    value="shubham@gmail.com"
+    />
+    <br/>
+    <input type="submit" value="login"/>  
+<h2 >
+    WELCOME TO <span style="color:red">MY WEBSITE</span>
+    <!-- dekho agar kisi word ka colour chamge karna hai to ham div nahi use karenge span use karenge qki div block  element ha vo niche ;lee aayega line se  -->
+</h2>
+</div>
+
+</hr>
+<div>
+    <lable for="range">Range:</lable>
+    <input type="range" name="volume" min="0" max="100" value="80 "/>
+</div><br/>
+<div>
+    <lable for="birthday">Birthday:</lable>
+    <input type="data" name="birthday"/>
+</div><br/>
+
+<div>
+<lable for="appointmenttime">appointment time:</lable>
+<input type="date" name="birthday"/>
+</div>
+<div>
+<lable for="favoritecolor">favoritecolor:</lable>
+<input type="color" name="favoritecolor"/>
+</div>
+<div>
+    <lable for="website">website</lable>
+    <input type="url" name="website" placeholder="enter  website url"/>
+
+</div><br/>
+<div>
+<lable for="expirydate">month&year</lable>
+<input type="month" name="expirydate"/>    
+</div><br/>
+<div>
+  <lable for="week">vacationweek:</lable>
+  <input type="week" name="week" />
+</div><br/>
+
+<fieldset>
+    <legend>personal info</legend>
+<div>
+    <label for="username">username</label>
+    <input type="text" id="username" />
+</div>
+<div>
+    <lable for="email">email</lable>
+    <input type="email" id="inter the email" />
+</div>
+<div>
+    <input type="submit" value="submit" />
+</div>
+<button type="submit">submit</button>
+<div>
+    <lable for="password">password</lable>
+    <input type="password" id="password" />
+</div>
+<div>
+    <lable for="number">max player</lable>
+    <input type="number" id="number" max="5" min="1" />
+</div>
+<div>
+    <lable for="gender">gender</lable>
+    <input type="radio" name="gender" value="female" />female
+    <input type="radio" name="gender" value="male" />male
+</div>
+<div>
+    <lable for="hobbies">fav hobbies</lable>
+    <input type="checkbox" name="intrest" value="music" />music
+    <input type="checkbox" name="intrest" value="sport" />sport
+</div>
+</hr>
+<div>
+    <lable for="country">fav country:</lable>
+    <select name="country" id="country">
+        <option value="usa">usa</option>
+        <option value="china">china</option>
+        <option value="england">england</option>
+        <option value="india">india</option>
+    </div>
+</fieldset>
+
+</form>
+<h3>html sementic element</h3>
+<!-- DIV ke jagah unka nam use karna jo bhi  -->
+ 
+</body>
+</html> 
